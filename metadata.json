@@ -1,0 +1,5 @@
+{
+  "name": "Moon Phase Tracker",
+  "description": "An application that displays the current moon phase for any location in the world. Enter a city, state, or country to see what the moon looks like from your perspective.",
+  "requestFramePermissions": []
+}
